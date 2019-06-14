@@ -10,7 +10,7 @@ Develop a modular system or platform design that allows solar charge controllers
 
 Typical charge controllers consist of several sub-circuits that could be separated into different PCBs. This would allow to have a strictly modular design and upgrade the hardware step by step. It will also increase repairability.
 
-## User interface module
+### User interface module
 
 Mechanical integration in the front of the housing.
 
@@ -23,7 +23,7 @@ Possible module variants:
 - Display + Buttons
 - Bluetooth module
 
-## Power supply module
+### Power supply module
 
 Mechanical integration in the front or the side of the housing.
 
