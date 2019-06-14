@@ -1,8 +1,8 @@
 # Industrial Design Graduation project brief:
 
-The designer is expected to look at the projects current challenges and vision for impact. This includes the strategy and priorities of Libresolar. Furthermore there should be enough room to study, understand and propose new concepts.
+The designer is expected to look at the projects, current challenges and vision of Libresolar. This includes the strategy and priorities of Libresolar as an open hardware venture.
 
-## The starting point and hypothesis for the project can be
+## The starting point and hypothesis for the project:
 
 Develop a modular system or platform design that allows solar charge controllers to be upgradable and extendable. The platform approach should provide a design architecture that is highly modular sharing standard components while providing room for relevant customizations, adaptations.
 
