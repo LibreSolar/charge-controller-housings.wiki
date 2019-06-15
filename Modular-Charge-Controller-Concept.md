@@ -25,3 +25,8 @@ Possible module variants:
 - Single USB port with less power (=cheaper)
 - USB-C port in the future
 - 12V external jack
+
+## Further reading
+
+https://hackaday.com/2018/02/27/can-open-source-hardware-be-like-open-source-software/
+https://wiki.opensourceecology.org/wiki/Contract-First_Design
