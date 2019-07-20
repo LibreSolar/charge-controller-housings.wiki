@@ -17,7 +17,7 @@ Possible module variants:
 
 Mechanical integration in the front or the side of the housing.
 
-Would be connected to the charge controller main board via 2 wires and plug (possibly JST XH).
+Would be connected to the charge controller main board via 2 wires and plug, possibly JST PH or Würth WR-WTB 2.00 (for JST XH there are no SMD connectors available).
 
 Possible module variants:
 
