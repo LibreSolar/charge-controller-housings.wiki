@@ -9,7 +9,7 @@ Would be connected to the charge controller main board via the already existing 
 Possible module variants:
 
 - LEDs for SOC and load output indication
-- Display (OLED or LED)
+- Display (OLED or LCD)
 - Display + Buttons
 - Bluetooth module
 
